@@ -60,7 +60,7 @@
     "@types/react-dom": "^19.2.3",
     "@types/tar": "^7.0.87",
     "@vitejs/plugin-react": "^4.5.2",
-    "concurrently": "^9.1.2",
+    "concurrently": "^9.2.4",
     "eslint": "^9.28.0",
     "husky": "^9.1.7",
     "jsdom": "^29.1.1",
